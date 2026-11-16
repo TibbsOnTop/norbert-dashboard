@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T07:28:57.342Z",
+  "generatedAt": "2026-11-16T07:28:50.071Z",
   "overview": {
     "period": "Week 2 — Aug",
     "big3": [
@@ -65,7 +65,7 @@
     "priorities": "",
     "proof": "",
     "dateStart": "2026-09-27",
-    "progressPct": 48
+    "progressPct": 56
   },
   "season": {
     "annual": {
@@ -83,7 +83,7 @@
       "energyGauge": null
     },
     "weekly": {
-      "period": "Week 2 - Nov",
+      "period": "Week 4 - Nov",
       "status": null,
       "showUpAs": "",
       "skillPracticing": ""
